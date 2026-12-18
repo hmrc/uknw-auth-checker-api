@@ -11,7 +11,8 @@ lazy val microservice = Project("uknw-auth-checker-api", file("."))
   .settings(
     libraryDependencies ++= AppDependencies.compile ++ AppDependencies.test,
     excludeDependencies ++= Seq(
-      ExclusionRule("com.rabbitmq", "amqp-client"),
+      ExclusionRule("at.yawk.lz4", "lz4-java"),
+      ExclusionRule("com.rabbitmq", "amqp-client")
     ),
     // https://www.scala-lang.org/2021/01/12/configuring-and-suppressing-warnings.html
     // suppress warnings in generated routes files
